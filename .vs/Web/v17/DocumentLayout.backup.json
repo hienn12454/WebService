@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TUF\\Desktop\\Github\\Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23D4C950-B37B-4A69-97F8-78338757254E}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\presentationlayer\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23D4C950-B37B-4A69-97F8-78338757254E}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAC9682-D41C-41E4-9858-AE2DBD8B8B1B}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\businesslayer\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAC9682-D41C-41E4-9858-AE2DBD8B8B1B}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAC9682-D41C-41E4-9858-AE2DBD8B8B1B}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\businesslayer\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAC9682-D41C-41E4-9858-AE2DBD8B8B1B}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\dataaccesslayer\\enum\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\enum\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\dataaccesslayer\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\dataaccesslayer\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23D4C950-B37B-4A69-97F8-78338757254E}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23D4C950-B37B-4A69-97F8-78338757254E}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\dataaccesslayer\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23D4C950-B37B-4A69-97F8-78338757254E}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23D4C950-B37B-4A69-97F8-78338757254E}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\dataaccesslayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\tuf\\desktop\\github\\web\\dataaccesslayer\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E647716-AB92-451E-80B4-1A2EBDF5C83D}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\BusinessLayer\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\BusinessLayer\\Services\\UserService.cs",
+              "RelativeToolTip": "BusinessLayer\\Services\\UserService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwC4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:53:53.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\BusinessLayer\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\BusinessLayer\\DTOs\\UserDTO.cs*",
+              "RelativeToolTip": "BusinessLayer\\DTOs\\UserDTO.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:45:17.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\Controllers\\UserController.cs*",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\UserController.cs*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:44:18.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\Program.cs",
+              "RelativeToolTip": "PresentationLayer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:42:11.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "DataAccessLayer\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:40:44.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:29:19.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Enum\\UserRole.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Enum\\UserRole.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Enum\\UserRole.cs",
+              "RelativeToolTip": "DataAccessLayer\\Enum\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:46:11.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Entities\\Users.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Entities\\Users.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Entities\\Users.cs",
+              "RelativeToolTip": "DataAccessLayer\\Entities\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T05:56:39.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAtwCYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:09:45.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:09:17.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "PresentationLayer\\appsettings.json",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\appsettings.json",
+              "RelativeToolTip": "PresentationLayer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T05:46:26.933Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
