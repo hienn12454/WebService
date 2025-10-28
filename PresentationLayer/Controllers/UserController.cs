@@ -26,7 +26,7 @@ namespace PresentationLayer.Controllers
         }
 
         [HttpPost("login")]
-        public async Task<IActionResult> Login(LoginRequest dto)
+        public async Task<IActionResult> Login([FromBody] LoginRequest dto)
         {
             var res = await _users.LoginAsync(dto.EmailOrUsername, dto.Password);
             if (!res.Success) return Unauthorized(new { res.Error });

@@ -25,8 +25,8 @@ builder.Services.AddSession(o =>
     o.IdleTimeout = TimeSpan.FromHours(1);
     o.Cookie.HttpOnly = true;
     o.Cookie.IsEssential = true;
-    o.Cookie.SecurePolicy = CookieSecurePolicy.Always; // bật HTTPS khi deploy
-    o.Cookie.SameSite = SameSiteMode.Strict;           // nếu test cross-site, đổi thành None
+    o.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest; // hoạt động với cả HTTP và HTTPS
+    o.Cookie.SameSite = SameSiteMode.Lax;           // Lax cho phép cookies hoạt động tốt hơn
 });
 
 // Cookie Authentication
@@ -37,6 +37,9 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
         opts.AccessDeniedPath = "/auth/denied";
         opts.ExpireTimeSpan = TimeSpan.FromHours(8);
         opts.SlidingExpiration = true;
+        opts.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest; // hỗ trợ cả HTTP và HTTPS
+        opts.Cookie.SameSite = SameSiteMode.Lax;
+        opts.Cookie.HttpOnly = true;
         // opts.Cookie.Name = ".Web.Auth"; // (tuỳ chọn) đặt tên cookie
     });
 

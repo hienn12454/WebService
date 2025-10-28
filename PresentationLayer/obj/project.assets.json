@@ -1749,11 +1749,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\PresentationLayer.csproj",
+      "projectUniqueName": "C:\\Users\\TUF\\Desktop\\Github\\WebService\\PresentationLayer\\PresentationLayer.csproj",
       "projectName": "PresentationLayer",
-      "projectPath": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\PresentationLayer.csproj",
+      "projectPath": "C:\\Users\\TUF\\Desktop\\Github\\WebService\\PresentationLayer\\PresentationLayer.csproj",
       "packagesPath": "C:\\Users\\TUF\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\TUF\\Desktop\\Github\\Web\\PresentationLayer\\obj\\",
+      "outputPath": "C:\\Users\\TUF\\Desktop\\Github\\WebService\\PresentationLayer\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1774,11 +1774,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\TUF\\Desktop\\Github\\Web\\BusinessLayer\\BusinessLayer.csproj": {
-              "projectPath": "C:\\Users\\TUF\\Desktop\\Github\\Web\\BusinessLayer\\BusinessLayer.csproj"
+            "C:\\Users\\TUF\\Desktop\\Github\\WebService\\BusinessLayer\\BusinessLayer.csproj": {
+              "projectPath": "C:\\Users\\TUF\\Desktop\\Github\\WebService\\BusinessLayer\\BusinessLayer.csproj"
             },
-            "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\DataAccessLayer.csproj": {
-              "projectPath": "C:\\Users\\TUF\\Desktop\\Github\\Web\\DataAccessLayer\\DataAccessLayer.csproj"
+            "C:\\Users\\TUF\\Desktop\\Github\\WebService\\DataAccessLayer\\DataAccessLayer.csproj": {
+              "projectPath": "C:\\Users\\TUF\\Desktop\\Github\\WebService\\DataAccessLayer\\DataAccessLayer.csproj"
             }
           }
         }
